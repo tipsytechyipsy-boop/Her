@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: cake-for-you
+    runtime: static
+    staticPublishPath: .
